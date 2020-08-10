@@ -17,6 +17,8 @@ If you want to learn about python visit [Here](https://github.com/chavarera/Pyth
 - Push the code
 - Create a pull request
 
+## Connect On Social media
+[Join WhatsApp group](https://chat.whatsapp.com/Ghp25kidWLaGrAVA0G0GAa)
 ## Contributors ✨
 
 Thanks goes to these wonderful people
@@ -64,4 +66,22 @@ Sr no | Project Name | Author
 40 | [Scrape Youtube video comment](https://github.com/chavarera/python-mini-projects/tree/master/projects/Web%20scraping%20a%20youtube%20comment) | [Saicharan67](https://github.com/Saicharan67)
 41 | [Website Summerization](https://github.com/chavarera/python-mini-projects/tree/master/projects/Web%20scraping%20a%20youtube%20comment) | [Believe Ohiozua](https://github.com/believeohiozua)
 42 | [Text To speech(mp3)](https://github.com/chavarera/python-mini-projects/tree/master/projects/TextToSpeech) | [Sergej Dikun](https://github.com/Serhazor)
-
+43 | [Image format conversio)](https://github.com/chavarera/python-mini-projects/tree/master/projects/convert_Imgs) | [Ramon Ferreira](https://github.com/ramonfsk)
+44 | [Save random article from wikipedia](https://github.com/chavarera/python-mini-projects/tree/master/projects/Random_Wikipedia_Article) | [Rakshit Puri](https://github.com/skate1512)
+45 | [Check website connectivity](https://github.com/chavarera/python-mini-projects/tree/master/projects/check%20website%20connectivity) | [Shiv Thakur](https://github.com/ShivSt)
+46 | [Fetch city weather information](https://github.com/chavarera/python-mini-projects/tree/master/projects/Fetch%20Current%20Weather) | [Kushal Agrawal](https://github.com/kushal98)
+47 | [Calculator App](https://github.com/chavarera/python-mini-projects/tree/master/projects/Create%20calculator%20app) | [Gaodong](https://github.com/xlgd)
+48 | [Merge Csv files](https://github.com/chavarera/python-mini-projects/tree/master/projects/Merge%20CSV%20Files) | [Kushal Agrawal](https://github.com/kushal98)
+49 | [Fetch tweets and save in csv](https://github.com/chavarera/python-mini-projects/tree/master/projects/Fetch%20and%20Store%20Tweets) | [Kushal Agrawal](https://github.com/kushal98)
+50 | [Language Translator using googletrans](https://github.com/chavarera/python-mini-projects/tree/master/projects/Language%20Translator) | [Ashiqur Rahman Tusher](https://github.com/ashikurt77)
+51 | [Split video using timeperiod](https://github.com/chavarera/python-mini-projects/tree/master/projects/split%20a%20video%20file%20by%20given%20time%20period) | [Chathura Nimesh](https://github.com/kana800/)
+52 | [Fetch unique words from file](https://github.com/chavarera/python-mini-projects/tree/master/projects/Unique%20words%20in%20a%20file) | [Rakshit Puri](https://github.com/skate1512)
+53 | [Speech to text converter](https://github.com/chavarera/python-mini-projects/tree/master/projects/Speech%20to%20text) | [Paulo Henrique](https://github.com/chavarera/python-mini-projects/tree/master/projects/Speech%20to%20text)
+54 | [Set Random Wallpaper](https://github.com/chavarera/python-mini-projects/tree/master/projects/write%20a%20script%20to%20download%20a%20random%20image%20from%20unsplash%20and%20set%20it%20as%20wallpaper) | [Chathura Nimesh](https://github.com/kana800/)
+55 | [Find Dominant color from image](https://github.com/chavarera/python-mini-projects/tree/master/projects/dominant%20color) | [Mitesh](https://github.com/Mitesh2499)
+56 | [ascii art](https://github.com/chavarera/python-mini-projects/tree/master/projects/asciiart) | [Shiny Akash](https://github.com/Shiny-Akash)
+57 | [Merge Pdf Files](https://github.com/chavarera/python-mini-projects/tree/master/projects/merge%20pdfs) | [ShivSt](https://github.com/ShivSt)
+58 | [Fetch Open Port](https://github.com/chavarera/python-mini-projects/tree/master/projects/Fetch%20Open%20Ports) | [Kushal Agrawal](https://github.com/kushal98)
+59 | [Convert Numbers To Words](https://github.com/chavarera/python-mini-projects/tree/master/projects/convert%20numbers%20to%20word) | [Niraj Shrestha](https://github.com/CrestNiraj12)
+60 | [Restart and Shutdown System](https://github.com/chavarera/python-mini-projects/tree/master/projects/Shutdown%20or%20restart%20your%20device) | [Phillibob55](https://github.com/Phillibob55)
+61 | [Check website connectivity](https://github.com/chavarera/python-mini-projects/tree/master/projects/qr%20code%20generator) | [Shiv Thakur](https://github.com/ShivSt)
